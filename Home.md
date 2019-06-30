@@ -20,4 +20,8 @@ Als continuous integration gebruik ik Bitrise. Dit is een tool om simpel je Xama
 * bitrise.io alle tests uitvoeren
 * bitrise.io vervolgens fastlane.tools automation uitvoeren
 * bitrise.io stuurt mij direct een mail over de status van de build (geslaagd/niet geslaagd)
+
+## Adviesrapport
+
+[Adviesrapport](https://www.icloud.com/iclouddrive/0ND0Oc-IvjsQz-nRyDUqu4SJA#Adviesrapport)
  
