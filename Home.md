@@ -7,9 +7,11 @@ Dit zorgt er voor dat alle tests uitgevoerd worden met xUnit
 
 ## Requirements
 
-.NET Core: 2.2.3
-iOS iPhone X 12.2
-Google Pixel II API level 27
+|Wat|Versie|
+|---|---|
+| .NET Core | 2.2.3 |
+| iPhone X - iOS  | 12.2 |
+| Google Pixel II | API level 27 |
 
 ## CI
 
