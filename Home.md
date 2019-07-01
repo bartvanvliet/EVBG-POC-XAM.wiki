@@ -25,5 +25,5 @@ Als continuous integration gebruik ik Bitrise. Dit is een tool om simpel je Xama
 
 ## Adviesrapport
 
-[Adviesrapport](https://www.icloud.com/iclouddrive/0ND0Oc-IvjsQz-nRyDUqu4SJA#Adviesrapport)
+[Adviesrapport](https://www.dropbox.com/s/eq24oxd5cj17jo2/Adviesrapport.pdf?dl=0)
  
